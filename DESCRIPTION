@@ -1,5 +1,5 @@
 Package: MRQSP
-Title: MR-Calibrated QSP for IL6R-Targeted Cardiovascular Therapy
+Title: QSP Model of IL-6 Pathway Inhibition and Cardiovascular Risk
 Version: 0.1.0
 Authors@R: c(
     person("First", "Last", , "first.last@institution.edu", role = c("aut", "cre")),
