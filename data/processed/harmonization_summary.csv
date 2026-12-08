@@ -1,0 +1,9 @@
+outcome_name,n_exposure_snps,n_outcome_snps,n_overlapping,n_palindromic,n_palindromic_removed,n_allele_flipped,n_final,action_on_palindromic
+CAD,3,3,3,0,0,0,3,guess
+HF,3,3,3,0,0,0,3,guess
+Stroke,3,3,3,0,0,0,3,guess
+LDL,3,3,3,0,0,0,3,guess
+HDL,3,3,3,0,0,0,3,guess
+Triglycerides,3,3,3,0,0,0,3,guess
+Infection,3,3,3,0,0,0,3,guess
+Stroke_ischemic,3,3,3,0,0,0,3,guess

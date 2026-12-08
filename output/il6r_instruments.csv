@@ -1,0 +1,4 @@
+SNP,pval,id.exposure,chromosome,position,effect_allele,other_allele,eaf,beta,se,N,exposure,mr_keep.exposure,pval_origin.exposure,data_source.exposure,F_stat,is_weak
+rs11265611,1e-200,prot-a-1540,1,154395125,A,G,0.59587,0.8371,0.0209,3301,Interleukin-6 receptor subunit alpha || id:prot-a-1540,TRUE,reported,igd,1604.21329639889,FALSE
+rs3766924,7.94328e-38,prot-a-1540,1,154571826,T,C,0.2088,-0.3863,0.03,3301,Interleukin-6 receptor subunit alpha || id:prot-a-1540,TRUE,reported,igd,165.808544444444,FALSE
+rs72700223,6.91831e-06,prot-a-1540,1,154707303,A,G,0.06153,-0.234,0.052,3301,Interleukin-6 receptor subunit alpha || id:prot-a-1540,TRUE,reported,igd,20.25,FALSE

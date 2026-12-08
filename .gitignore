@@ -1,0 +1,26 @@
+# Secrets: the OpenGWAS token lives in .Renviron
+.Renviron
+.env
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+
+# Python
+__pycache__/
+*.pyc
+
+# Office, Google Drive and operating-system files
+~$*
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Manuscript and release files are kept outside this repository
+manuscript/
+manuscript_JPKPD/
+release/
+*.zip

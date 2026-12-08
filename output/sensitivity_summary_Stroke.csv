@@ -1,0 +1,3 @@
+test,statistic,pval,result,outcome_name
+Cochran's Q Heterogeneity,Q = 0.38,0.537214070860476,No significant heterogeneity,Stroke
+MR-Egger Intercept (Pleiotropy),Intercept = 0.0108,0.608070305399344,No evidence of directional pleiotropy,Stroke

@@ -1,0 +1,19 @@
+"scenario","arm","week","crp_mg_l","reduction_pct"
+"frozen","tocilizumab",0,2.3,0
+"frozen","tocilizumab",4,0.348980881520361,84.8269181947669
+"frozen","tocilizumab",24,0.347574763074585,84.8880537793659
+"frozen","untreated",0,2.3,0
+"frozen","untreated",4,2.09556760094462,8.88836517632102
+"frozen","untreated",24,2.10267415011459,8.57938477762635
+"initial CRP only","tocilizumab",0,22.2,0
+"initial CRP only","tocilizumab",4,0.348980916383473,98.4280138901645
+"initial CRP only","tocilizumab",24,0.34757476306308,98.4343479141303
+"initial CRP only","untreated",0,22.2,0
+"initial CRP only","untreated",4,2.09556761615678,90.560506233528
+"initial CRP only","untreated",24,2.10267415011459,90.5284948193036
+"initial CRP and synthesis scaled","tocilizumab",0,22.2,0
+"initial CRP and synthesis scaled","tocilizumab",4,3.36842416018622,84.8269181973593
+"initial CRP and synthesis scaled","tocilizumab",24,3.35485206034042,84.8880537822504
+"initial CRP and synthesis scaled","untreated",0,22.2,0
+"initial CRP and synthesis scaled","untreated",4,20.2267827308414,8.88836607729111
+"initial CRP and synthesis scaled","untreated",24,20.2953765793669,8.57938477762637

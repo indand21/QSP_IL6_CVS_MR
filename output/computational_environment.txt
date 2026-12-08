@@ -1,0 +1,14 @@
+R version 4.4.3 (2025-02-28 ucrt)
+Platform x86_64-w64-mingw32
+deSolve 1.42
+TwoSampleMR 0.7.14
+ieugwasr 1.2.1
+ggplot2 4.0.0
+testthat 3.2.3
+data.table 1.17.8
+sensitivity 1.30.1
+lhs 1.2.0
+future.apply 1.20.0
+Rcpp 1.1.0
+dplyr 1.2.0
+coloc unavailable

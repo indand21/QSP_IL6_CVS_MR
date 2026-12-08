@@ -1,0 +1,4 @@
+markername	chr	bp_hg19	effect_allele	noneffect_allele	effect_allele_freq	median_info	model	beta	se_dgc	p_dgc	het_pvalue	n_studies
+rs11265611	1	154395125	A	G	.571991	.91	FIXED	-.054939	.0096733	1.35e-08	.000257	48
+rs3766924	1	154571826	C	T	.771129	1	FIXED	-.008719	.0107683	.4181164	.187179	48
+rs72700223	1	154707303	G	A	.925436	.792	FIXED	.045866	.0197724	.0203574	.09556	46

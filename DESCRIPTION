@@ -1,0 +1,45 @@
+Package: MRQSP
+Title: MR-Calibrated QSP for IL6R-Targeted Cardiovascular Therapy
+Version: 0.1.0
+Authors@R: c(
+    person("First", "Last", , "first.last@institution.edu", role = c("aut", "cre")),
+    person("Co", "Author", , "co.author@institution.edu", role = "aut")
+    )
+Description: Integrates Mendelian Randomization with Quantitative Systems
+    Pharmacology to model IL-6 receptor-targeted cardiovascular therapy.
+    Uses cis-pQTL instruments for IL6R to estimate causal effects on
+    cardiovascular outcomes, then calibrates a mechanistic ODE model
+    of IL-6 signaling, hepatic acute-phase response, and vascular
+    inflammation for dose-response prediction and modality comparison.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends:
+    R (>= 4.2.0)
+Imports:
+    deSolve,
+    data.table,
+    dplyr,
+    ggplot2,
+    tidyr,
+    purrr,
+    stringr,
+    lubridate,
+    logger,
+    cli,
+    TwoSampleMR,
+    MVMR,
+    coloc,
+    MRPRESSO,
+    ieugwasr,
+    sensitivity,
+    lhs,
+    coda
+Suggests:
+    rstan,
+    cmdstanr,
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

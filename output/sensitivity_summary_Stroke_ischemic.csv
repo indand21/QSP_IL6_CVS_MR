@@ -1,0 +1,3 @@
+test,statistic,pval,outcome_name
+IVW Cochran Q,0.31083739098331,0.856056675366664,Stroke_ischemic
+MR-Egger intercept,0.000391759528644176,0.987492671619318,Stroke_ischemic
