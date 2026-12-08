@@ -5,12 +5,15 @@ Authors@R: c(
     person("First", "Last", , "first.last@institution.edu", role = c("aut", "cre")),
     person("Co", "Author", , "co.author@institution.edu", role = "aut")
     )
-Description: Integrates Mendelian Randomization with Quantitative Systems
-    Pharmacology to model IL-6 receptor-targeted cardiovascular therapy.
-    Uses cis-pQTL instruments for IL6R to estimate causal effects on
-    cardiovascular outcomes, then calibrates a mechanistic ODE model
-    of IL-6 signaling, hepatic acute-phase response, and vascular
-    inflammation for dose-response prediction and modality comparison.
+Description: Implements a quantitative systems pharmacology model of IL-6
+    pathway inhibition by tocilizumab, ziltivekimab and sgp130Fc that links
+    antibody disposition, IL-6 signaling, C-reactive protein, lipids, arterial
+    plaque and a cardiovascular event hazard. The C-reactive protein response
+    is calibrated to the SUMMACTA trial, and the model is tested against
+    independent clinical trials. A parallel Mendelian randomization analysis
+    of circulating IL-6 receptor protein estimates associations with
+    cardiovascular, lipid and infection outcomes; its estimates do not set
+    any model parameter.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
