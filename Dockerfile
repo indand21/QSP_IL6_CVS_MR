@@ -1,7 +1,7 @@
 FROM rocker/verse:4.3.0
 
 LABEL maintainer="MR-QSP Team"
-LABEL description="MR-Calibrated QSP for IL6R-Targeted Cardiovascular Therapy"
+LABEL description="QSP Model of IL-6 Pathway Inhibition and Cardiovascular Risk"
 
 # Install system dependencies
 RUN apt-get update && \

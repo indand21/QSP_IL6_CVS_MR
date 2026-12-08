@@ -1,4 +1,4 @@
-# R Package Dependencies for MR-Calibrated QSP
+# R Package Dependencies for the QSP Model of IL-6 Pathway Inhibition and Cardiovascular Risk
 # Install with: install.packages(readLines("requirements.txt"))
 # Or via renv: renv::restore()
 
